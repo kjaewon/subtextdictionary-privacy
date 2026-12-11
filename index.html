@@ -52,11 +52,11 @@
 <body>
 <main>
   <h1>속뜻 사전 개인정보처리방침</h1>
-  <p class="effective-date">시행일: 2026년 12월 6일</p>
+  <p class="effective-date">시행일: 2026년 12월 12일</p>
 
 <p>속뜻 사전(<code>com.next2great.subtextdictionary</code>, 이하 "앱")은 일상에서 들은 표현의 속뜻을 풀이와 함께 읽고, 사전에 없는
 표현에 내 정의를 남기는 Android 사전 앱입니다. 앱은 로그인이나 회원가입 기능이 없고, 운영자가 별도로 운영하는 서버가
-없으며, 이용자가 입력한 문장이나 기록을 운영자에게 직접 전송하지 않습니다. 사전 내용과 검색은 앱 안에서 처리되어 인터넷 연결 없이 쓸 수 있습니다. 광고, 사용자가 허용한 사용 통계와
+없으며, 이용자가 입력한 문장이나 기록을 운영자에게 직접 전송하지 않습니다. 사전 내용과 검색은 앱 안에서 처리되어 인터넷 연결 없이 쓸 수 있습니다. 광고, 사용 통계와 오류 보고,
 Google Play 기능에는 인터넷 연결이 사용될 수 있습니다.</p>
 <h2>1. 입력한 문장과 검색</h2>
 <p>이용자가 홈에 입력하거나 붙여넣은 문장, 메신저 등 다른 앱의 공유 메뉴로 보낸 문장은 기기 안에서만 검색에 쓰입니다.
@@ -105,14 +105,23 @@ Google Play 기능에는 인터넷 연결이 사용될 수 있습니다.</p>
 자세한 내용은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>과
 <a href="https://policies.google.com/technologies/ads">Google 광고 안내</a>를 참고해 주세요.</p>
 <h2>7. 사용 통계와 오류 보고</h2>
-<p>속뜻 사전은 앱 개선을 위해 Google의 <strong>Firebase 애널리틱스(Google Analytics for Firebase)</strong>를 사용합니다.
-사용자가 앱 설정에서 사용 통계 전송을 켰을 때만 화면 조회, 앱 사용 시간, 앱 버전, 기기·운영체제 정보,
-앱 설치별 식별자와 IP 주소로 추정한 대략적인 지역 등 사용 통계가 Google에 전송됩니다. 기본 설정은 꺼짐이며
-설정에서 언제든 끌 수 있습니다. Firebase Analytics의 광고 식별자 수집은 사용하지 않도록 설정했습니다.
-자세한 내용은 <a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호 안내</a>와
-<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 참고해 주세요.</p>
-<p>앱에 입력한 검색 문장과 이용자가 작성한 내 정의는 통계 이벤트에 포함하지 않습니다.
-앱은 Firebase Crashlytics 오류 보고를 사용하지 않습니다.</p>
+<p>속뜻 사전은 앱의 오류를 찾아 고치기 위해 Google의 <strong>Firebase Crashlytics</strong>를 사용합니다. 앱이 비정상 종료되거나
+처리하지 못한 오류가 생기면 다음 정보가 Google 서버로 전송됩니다.</p>
+<ul>
+<li>오류가 난 위치와 직전의 실행 흐름(스택 트레이스), 오류 발생 시각</li>
+<li>앱 버전, 기기 모델, 운영체제 버전, 화면 방향, 남은 메모리·저장공간 같은 기기 상태</li>
+<li>앱 설치마다 무작위로 만들어지는 Crashlytics 설치 식별자</li>
+</ul>
+<p>이 정보에는 이름, 연락처, 계정, 사용자가 앱에 입력한 내용이 포함되지 않으며, 오류 분석과 앱 품질 개선에만 사용합니다.
+전송된 정보는 Google이 <a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호 안내</a>에 따라 처리하며,
+Crashlytics 오류 기록은 약 90일 동안 보관된 뒤 삭제됩니다.</p>
+<p>속뜻 사전은 어떤 화면과 기능이 쓰이는지 알고 앱을 개선하기 위해 Google의 <strong>Firebase 애널리틱스(Google Analytics for Firebase)</strong>를
+사용합니다. 화면 조회, 앱 사용 시간, 앱 버전, 기기·운영체제 정보, 앱 설치별 식별자와 IP 주소로 추정한 대략적인 지역 등
+사용 통계가 Google에 전송됩니다. 사용 통계 전송은 기본으로 켜져 있으며, 앱 설정의 "사용 통계 보내기"를 끄면 언제든 멈출 수
+있습니다. Firebase 애널리틱스의 광고 식별자 수집과 광고 목적 사용은 하지 않도록 설정했습니다. 이벤트 데이터는 Google Analytics
+설정에 따라 최대 14개월 동안 보관되며, <a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호 안내</a>와
+<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>에 따라 처리됩니다.</p>
+<p>앱에 입력한 검색 문장과 이용자가 작성한 내 정의는 통계 이벤트와 오류 보고에 포함하지 않습니다.</p>
 <h2>8. 아동</h2>
 <p>앱은 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
 <h2>9. 정보 삭제</h2>
