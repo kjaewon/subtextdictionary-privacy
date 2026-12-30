@@ -1,8 +1,86 @@
-# 속뜻 사전 개인정보처리방침 / Between the Lines Privacy Policy
+# Between the Lines Privacy Policy / 속뜻 사전 개인정보처리방침
 
-시행일 / Effective date: 2026-12-28 · 개정일 / Revised: 2026-12-30
+Effective date / 시행일: 2026-12-28 · Revised / 개정일: 2026-12-30
 
-[English](#en)
+[English](#en) · [한국어](#ko)
+
+## English {#en}
+
+Between the Lines (`com.next2great.subtextdictionary`, "the app"; Korean name: 속뜻 사전) is an Android dictionary app for reading the subtext of phrases you hear every day, with explanations, and for writing your own definitions of phrases the dictionary does not have. The app has no sign-in or accounts, the operator does not run a server of its own, and the app does not send the phrases you enter or your records directly to the operator. Dictionary content and search are handled inside the app and work without an internet connection. Ads, usage statistics, crash reports and Google Play features may use an internet connection.
+
+### 1. Phrases you enter and search
+
+Phrases you type or paste on the home screen, or send from another app such as a messenger through the share menu, are used for search only on your device. Semantic search, which finds expressions that are "Similar in meaning", also runs on a model stored on your device (IBM Granite Embedding), and searching alone does not send your phrase off the device. Phrases you do not save are gone once you close the app.
+
+The app reads text from the clipboard only when you tap "Paste".
+
+### 2. Information stored only on your device
+
+The app itself does not collect your name, email address, phone number, contacts, photos or location. When you use the app, the following is stored only in the app's private storage on your device.
+
+- Your own definitions that you chose to save (the phrase and the definition)
+- Phrases you collected with "I've heard this too" and your progress in the challenge
+- App language and theme, whether reminders are on and their time, and whether usage statistics are shared
+- The time at which an ad-free period earned from a rewarded ad ends
+
+This information is used only for the app's features and is not sent off your device. The app is excluded from Android cloud backup and device-to-device transfer, so your records do not move to a new device.
+
+### 3. Sharing cards
+
+When you tap "Share as a card" or share an image, the app makes an image from the phrase and definition on the screen and passes it to the Android share sheet. The image is created in the app's temporary storage, and images more than a day old are deleted the next time you make a card. You choose which app to send it to, and that app's policy applies after you send it.
+
+### 4. Asking an AI app
+
+When you choose "AI conversation" on an everyday phrase, the question may include the phrase on the screen, the example situation given in the dictionary, the satirical reading, the explanation, and your search phrase if it differs from the entry title. The example situation may not be something that actually happened, and the dictionary's satirical reading is not evidence of what the speaker really meant.
+
+After you choose "AI conversation", you can pick an external AI app, the system share sheet or the clipboard, without a separate preview of the question. The content described above is passed to the destination you pick. How that app sends or processes it is governed by that service's privacy policy. Please check whether it contains anything sensitive.
+
+### 5. Google Play features and opening other apps
+
+- **Downloading the semantic search model:** If you installed the app from Google Play, the model file can be downloaded through the Google Play Store app when you first use semantic search. This is handled under the [Google Privacy Policy](https://policies.google.com/privacy) and does not include the phrases you enter.
+- **Leaving a review, sharing the app, contacting us, viewing the original edition, and the privacy policy:** Google Play, the share sheet, your mail app or a browser opens only when you tap these. A contact email is pre-filled with the app version and your device and Android version, which help us answer; you can review and delete them before sending. After that, the policies of those apps and websites apply.
+
+### 6. Ads and the ad-free period
+
+The app shows Google AdMob banner ads in the lists of the everyday phrase dictionary and the Bierce dictionary. In Settings you can choose to watch a rewarded ad; once you meet the reward conditions, dictionary banner ads are hidden for 24 hours from that moment. The time the ad-free period ends is stored only on your device and is lost if you clear the app's data or reinstall the app.
+
+To request and show ads, Google and its advertising partners may process your advertising ID, IP address, approximate location, device and network information, and ad impression, click and diagnostic data to deliver and measure ads and to prevent fraud. Where consent is required, the app asks for your choice through Google's User Messaging Platform (UMP), and where applicable you can change it under "Ad privacy choices" in the app's settings. You can also reset or delete your advertising ID in Android settings. For details, see the [Google Privacy Policy](https://policies.google.com/privacy) and [How Google uses information in advertising](https://policies.google.com/technologies/ads).
+
+### 7. Usage statistics and crash reports
+
+The app uses Google's **Firebase Crashlytics** to find and fix errors. When the app crashes or an unhandled error occurs, the following is sent to Google's servers.
+
+- Where the error occurred and what was running just before it (stack trace), and the time of the error
+- App version, device model, operating system version, screen orientation, and device state such as free memory and storage
+- A Crashlytics installation identifier generated at random for each installation of the app
+
+This does not include your name, contacts, accounts or anything you enter in the app, and it is used only to analyze errors and improve the quality of the app. Google processes it as described in [Privacy and Security in Firebase](https://firebase.google.com/support/privacy), and Crashlytics error records are kept for about 90 days and then deleted.
+
+The app uses Google's **Firebase Analytics (Google Analytics for Firebase)** to learn which screens and features are used and to improve the app. Usage statistics are sent to Google, including screen views, time spent in the app, app version, device and operating system information, an identifier for each installation of the app, and an approximate region estimated from the IP address.
+
+- **European Economic Area (EEA), the United Kingdom and Switzerland:** From app version 1.2.0, sharing usage statistics is off by default. Statistics are sent only after you allow storing and accessing information for analytics in the ad consent form, or turn on "Share usage statistics" in the app's settings. You can withdraw consent at any time under "Ad privacy choices" in Settings or by turning off "Share usage statistics". If the two choices differ, the later one applies. The app determines the region on your device, from settings such as the device's country and time zone.
+- **Other regions:** Sharing usage statistics is on by default, and you can stop it at any time by turning off "Share usage statistics" in the app's settings.
+
+We have set Firebase Analytics not to collect the advertising ID or use data for advertising. Event data is kept for up to 14 months under our Google Analytics settings and is processed under [Privacy and Security in Firebase](https://firebase.google.com/support/privacy) and the [Google Privacy Policy](https://policies.google.com/privacy).
+
+Search phrases you enter in the app and definitions you write are not included in statistics events or crash reports.
+
+### 8. Children
+
+The app is not directed at children, and we do not knowingly collect personal information from children.
+
+### 9. Deleting your information
+
+You can delete your own definitions and the phrases collected with "I've heard this too" in the app. Clearing the app's data in your device settings or uninstalling the app deletes everything stored on your device.
+
+### 10. Changes to this policy
+
+If this policy changes, we will post the new version on this page and update the date.
+
+### 11. Contact
+
+- Developer: next2great
+- Email: next2great.dev@gmail.com
 
 ## 한국어 {#ko}
 
@@ -116,81 +194,3 @@ Firebase 애널리틱스의 광고 식별자 수집과 광고 목적 사용은 �
 
 - 개발자: next2great
 - 이메일: next2great.dev@gmail.com
-
-## English {#en}
-
-Between the Lines (`com.next2great.subtextdictionary`, "the app"; Korean name: 속뜻 사전) is an Android dictionary app for reading the subtext of phrases you hear every day, with explanations, and for writing your own definitions of phrases the dictionary does not have. The app has no sign-in or accounts, the operator does not run a server of its own, and the app does not send the phrases you enter or your records directly to the operator. Dictionary content and search are handled inside the app and work without an internet connection. Ads, usage statistics, crash reports and Google Play features may use an internet connection.
-
-### 1. Phrases you enter and search
-
-Phrases you type or paste on the home screen, or send from another app such as a messenger through the share menu, are used for search only on your device. Semantic search, which finds expressions that are "Similar in meaning", also runs on a model stored on your device (IBM Granite Embedding), and searching alone does not send your phrase off the device. Phrases you do not save are gone once you close the app.
-
-The app reads text from the clipboard only when you tap "Paste".
-
-### 2. Information stored only on your device
-
-The app itself does not collect your name, email address, phone number, contacts, photos or location. When you use the app, the following is stored only in the app's private storage on your device.
-
-- Your own definitions that you chose to save (the phrase and the definition)
-- Phrases you collected with "I've heard this too" and your progress in the challenge
-- App language and theme, whether reminders are on and their time, and whether usage statistics are shared
-- The time at which an ad-free period earned from a rewarded ad ends
-
-This information is used only for the app's features and is not sent off your device. The app is excluded from Android cloud backup and device-to-device transfer, so your records do not move to a new device.
-
-### 3. Sharing cards
-
-When you tap "Share as a card" or share an image, the app makes an image from the phrase and definition on the screen and passes it to the Android share sheet. The image is created in the app's temporary storage, and images more than a day old are deleted the next time you make a card. You choose which app to send it to, and that app's policy applies after you send it.
-
-### 4. Asking an AI app
-
-When you choose "AI conversation" on an everyday phrase, the question may include the phrase on the screen, the example situation given in the dictionary, the satirical reading, the explanation, and your search phrase if it differs from the entry title. The example situation may not be something that actually happened, and the dictionary's satirical reading is not evidence of what the speaker really meant.
-
-After you choose "AI conversation", you can pick an external AI app, the system share sheet or the clipboard, without a separate preview of the question. The content described above is passed to the destination you pick. How that app sends or processes it is governed by that service's privacy policy. Please check whether it contains anything sensitive.
-
-### 5. Google Play features and opening other apps
-
-- **Downloading the semantic search model:** If you installed the app from Google Play, the model file can be downloaded through the Google Play Store app when you first use semantic search. This is handled under the [Google Privacy Policy](https://policies.google.com/privacy) and does not include the phrases you enter.
-- **Leaving a review, sharing the app, contacting us, viewing the original edition, and the privacy policy:** Google Play, the share sheet, your mail app or a browser opens only when you tap these. A contact email is pre-filled with the app version and your device and Android version, which help us answer; you can review and delete them before sending. After that, the policies of those apps and websites apply.
-
-### 6. Ads and the ad-free period
-
-The app shows Google AdMob banner ads in the lists of the everyday phrase dictionary and the Bierce dictionary. In Settings you can choose to watch a rewarded ad; once you meet the reward conditions, dictionary banner ads are hidden for 24 hours from that moment. The time the ad-free period ends is stored only on your device and is lost if you clear the app's data or reinstall the app.
-
-To request and show ads, Google and its advertising partners may process your advertising ID, IP address, approximate location, device and network information, and ad impression, click and diagnostic data to deliver and measure ads and to prevent fraud. Where consent is required, the app asks for your choice through Google's User Messaging Platform (UMP), and where applicable you can change it under "Ad privacy choices" in the app's settings. You can also reset or delete your advertising ID in Android settings. For details, see the [Google Privacy Policy](https://policies.google.com/privacy) and [How Google uses information in advertising](https://policies.google.com/technologies/ads).
-
-### 7. Usage statistics and crash reports
-
-The app uses Google's **Firebase Crashlytics** to find and fix errors. When the app crashes or an unhandled error occurs, the following is sent to Google's servers.
-
-- Where the error occurred and what was running just before it (stack trace), and the time of the error
-- App version, device model, operating system version, screen orientation, and device state such as free memory and storage
-- A Crashlytics installation identifier generated at random for each installation of the app
-
-This does not include your name, contacts, accounts or anything you enter in the app, and it is used only to analyze errors and improve the quality of the app. Google processes it as described in [Privacy and Security in Firebase](https://firebase.google.com/support/privacy), and Crashlytics error records are kept for about 90 days and then deleted.
-
-The app uses Google's **Firebase Analytics (Google Analytics for Firebase)** to learn which screens and features are used and to improve the app. Usage statistics are sent to Google, including screen views, time spent in the app, app version, device and operating system information, an identifier for each installation of the app, and an approximate region estimated from the IP address.
-
-- **European Economic Area (EEA), the United Kingdom and Switzerland:** From app version 1.2.0, sharing usage statistics is off by default. Statistics are sent only after you allow storing and accessing information for analytics in the ad consent form, or turn on "Share usage statistics" in the app's settings. You can withdraw consent at any time under "Ad privacy choices" in Settings or by turning off "Share usage statistics". If the two choices differ, the later one applies. The app determines the region on your device, from settings such as the device's country and time zone.
-- **Other regions:** Sharing usage statistics is on by default, and you can stop it at any time by turning off "Share usage statistics" in the app's settings.
-
-We have set Firebase Analytics not to collect the advertising ID or use data for advertising. Event data is kept for up to 14 months under our Google Analytics settings and is processed under [Privacy and Security in Firebase](https://firebase.google.com/support/privacy) and the [Google Privacy Policy](https://policies.google.com/privacy).
-
-Search phrases you enter in the app and definitions you write are not included in statistics events or crash reports.
-
-### 8. Children
-
-The app is not directed at children, and we do not knowingly collect personal information from children.
-
-### 9. Deleting your information
-
-You can delete your own definitions and the phrases collected with "I've heard this too" in the app. Clearing the app's data in your device settings or uninstalling the app deletes everything stored on your device.
-
-### 10. Changes to this policy
-
-If this policy changes, we will post the new version on this page and update the date.
-
-### 11. Contact
-
-- Developer: next2great
-- Email: next2great.dev@gmail.com
